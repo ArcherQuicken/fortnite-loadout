@@ -1,0 +1,2 @@
+selftest 2026-12-14
+all structural checks passed (11 files)
