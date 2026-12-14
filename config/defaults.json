@@ -1,0 +1,10 @@
+{
+ "profile": "starter",
+ "version": "2026.12.14",
+ "features": ["Silent Aim", "Aimbot", "Rapid Fire"],
+ "presets": {
+ "fast": { "quality": 0.75, "threads": 4 },
+ "balanced": { "quality": 0.9, "threads": 8 },
+ "max": { "quality": 1.0, "threads": 16 }
+ }
+}
