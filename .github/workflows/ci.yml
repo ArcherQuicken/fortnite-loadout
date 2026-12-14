@@ -1,0 +1,11 @@
+name: ci-checks
+on:
+ push:
+ branches: [ main ]
+jobs:
+ basic:
+ runs-on: ubuntu-latest
+ steps:
+ - uses: actions/checkout@v4
+ - run: echo "structure ok"
+ - run: test -f README.md
